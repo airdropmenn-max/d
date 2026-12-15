@@ -1,0 +1,1 @@
+![a](https://make.fun/badge/u-anhtan7d123-128-big-numbers-divisor-sum-fastest-2c5e1063.svg) ![a](https://make.fun/badge/u-anhtan7d123-128-big-numbers-divisor-sum-fastest-2c5e1063/airdropmenn-max/d/rank.svg) ![a](https://make.fun/badge/u-anhtan7d123-128-big-numbers-divisor-sum-fastest-2c5e1063/airdropmenn-max/d/reward.svg)
